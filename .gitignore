@@ -1,0 +1,12 @@
+venv/
+.idea/
+**pycache**/
+*.pyc
+
+dataset/
+real/
+train_sample_videos/
+TestVideo/
+
+*.h5
+*.hdf5
